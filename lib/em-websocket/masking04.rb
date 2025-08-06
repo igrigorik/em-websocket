@@ -25,7 +25,7 @@ module EventMachine
       end
 
       def getbytes(start_index, count)
-        data = ''
+        data = String.new
         data.force_encoding('ASCII-8BIT') if data.respond_to?(:force_encoding)
         count.times do |i|
           data << getbyte(start_index + i)
